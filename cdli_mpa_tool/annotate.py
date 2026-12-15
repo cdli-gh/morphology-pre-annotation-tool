@@ -1,4 +1,5 @@
 import codecs
+import io
 import json
 import os
 import shutil
@@ -16,10 +17,16 @@ if HOME_DIR:
 else:
     FOLDER = os.path.join(ROOT_DIR, '.cdlimpatool')
 JSON_PATH = os.path.join(FOLDER, DICT_JSON)
+CONLL_HEADER = "# ID\tFORM\tSEGM\tXPOSTAG\tHEAD\tDEPREL\tMISC"
+AUTOMATED_ANNOTATION_COMMENT = "# automated_annotation: POS; NE; lemmata; morph\n"
 
 
 class CONLLAnnotator:
-    def __init__(self, pathname, verbose=False, no_output=False, add_underscores=False):
+    def __init__(self, pathname=None, verbose=False, no_output=False, add_underscores=False):
+        """
+        :param pathname: the CoNLL file annotated by process(). It can be left
+            out when the CoNLL comes from annotate_stream() or annotate_string().
+        """
         self.infile = pathname
         self.jsonfile = JSON_PATH
         self.verbose = verbose
@@ -111,19 +118,37 @@ class CONLLAnnotator:
                     self.__line_process(i + 1, line)
             else:
                 with codecs.open(outfile_name, 'w+', 'utf-8') as f1:
-                    for (i, line) in enumerate(f):
-                        # Detect the header line and prepend the automated annotation comment
-                        if line.strip() == "# ID\tFORM\tSEGM\tXPOSTAG\tHEAD\tDEPREL\tMISC":
-                            automated_annotation_comment = "# automated_annotation: POS; NE; lemmata; morph\n"
-                            f1.write(automated_annotation_comment)  # Write the comment line before the header
-
-                        processed_line = self.__line_process(i + 1, line)  # Process the current line
+                    for output_line in self.__annotated_lines(f):
                         try:
-                            f1.write(processed_line)  # Write the processed (or original) line to the file
+                            f1.write(output_line)
                         except IOError as e:
                             click.echo(f'\nError: Could not write the line to file {outfile_name}. Error: {e}')
+
+    def __annotated_lines(self, lines):
+        """Yield the output for ``lines``: each line annotated from the dictionary,
+        with the automated annotation comment written before the header."""
+        for (i, line) in enumerate(lines):
+            if line.strip() == CONLL_HEADER:
+                yield AUTOMATED_ANNOTATION_COMMENT
+            yield self.__line_process(i + 1, line)
 
     def process(self):
         self.__load_annotations()
         self.__file_process()
         self.__store_annotations()
+
+    def annotate_stream(self, stream):
+        """Annotate the CoNLL in ``stream`` and return the output file as a string.
+
+        ``stream`` is any iterable of lines: an open file, ``sys.stdin``, ``io.StringIO``.
+        Like process(), this loads the annotation dictionary and stores what it
+        learns from annotated lines, but it writes no output file.
+        """
+        self.__load_annotations()
+        output = ''.join(self.__annotated_lines(stream))
+        self.__store_annotations()
+        return output
+
+    def annotate_string(self, text):
+        """annotate_stream() for CoNLL given as a string."""
+        return self.annotate_stream(io.StringIO(text))

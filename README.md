@@ -89,6 +89,19 @@ To see the console messages of the tool, use --verbose/-v switch:
     
 If you don't give arguments, it will prompt for the path.
 
+## Using it from Python
+
+To annotate CoNLL you already have in memory, for example inside another tool, without writing an output file:
+
+```python
+from cdli_mpa_tool.annotate import CONLLAnnotator
+
+conll = "#new_text=P000001\n# ID\tFORM\tSEGM\tXPOSTAG\tHEAD\tDEPREL\tMISC\no.1.1\tlugal\n"
+annotated = CONLLAnnotator().annotate_string(conll)  # the output file, as a string
+```
+
+`annotate_stream(stream)` does the same for any iterable of lines (an open file, `sys.stdin`, …). Both use and update the annotated dictionary, like the command line tool.
+
 The annotated dictionary is stored as [json] in the home folder of the user which runs Python (will be root if you installed Python at the system level)
 
 (./cdli_mpa_tool/annotated_morph_dict.json) and it gets updated every time, 
