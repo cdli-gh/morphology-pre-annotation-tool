@@ -1,4 +1,5 @@
-POSTAGS = ["AJ", "AV", "NU", "CNJ", "DET", "J", "N", "PRP", "DN", "EN", "GN",
+POSTAGS = ["AJ", "AV", "NU", "CNJ", "DET", "J", "N", "PRP", "PP", "IJ", "PD", "X",
+           "DN", "EN", "GN",
            "MN", "PN", "RN", "SN", "TN", "WN", "AN", "CN", "FN", "LN", "ON",
            "QN", "YN"]
 
