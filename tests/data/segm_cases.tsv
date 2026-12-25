@@ -1,0 +1,49 @@
+segm	xpostag	slots_agree	citation_form	guide_word	sense	source	shape
+Eniggal[R27]	PN	yes	Eniggal	R27		P020003:o.col2.4.1	L#
+nubanda[overseer]	N	yes	nubanda	overseer		P020003:r.col1.1.1	L
+1(disz)[one]	NU	yes	1(disz)	one		P100099:o.2.1	LN
+szu[hand][-e]	N.L3-NH	yes	szu	hand		P100265:r.4.1	L-m
+niga[fattened][-ø]	NF.V.ABS	yes	niga	fattened		P100265:o.1.3	L-m+NF
+Abbasaga[1][-ak]-ta	PN.GEN.ABL	yes	Abbasaga	1		P101314:r.7.2	L#-m-m
+kug[silver]-bi[-ø]	N.3-SG-NH-POSS.ABS	yes	kug	silver		P110907:r.2.1	L-m-m
+ba-hulu[destroy][-ø]	MID.V.3-SG-S	yes	hulu	destroy		P100240:r.5.5	m-L-m
+ba[-n]-teg[accept][-ø]	MID.3-SG-H-A.V.3-SG-P	yes	teg	accept		P100265:r.4.2	m-m-L-m
+2(disz)[one]-ak-am	NU.GEN.COP-3-SG	yes	2(disz)	one		P100149:o.5.4	LN-m-m
+1(disz)[one]-sze	NU.TERM	yes	1(disz)	one		P100526:o.1.5	LN-m
+niga[fattened][-ø][-ø]	NF.V.ABS.ABS	yes	niga	fattened		P100159:o.1.3	L-m-m+NF
+Karzida[1][-ak][-ak][-ø]	SN.GEN.GEN.ABS	yes	Karzida	1		P100281:r.5.4	L#-m-m-m
+limmu[four]-bi-ak[-ø]	NU.3-SG-NH-POSS.GEN.ABS	yes	limmu	four		P101074:s1.col1.4.3	L-m-m-m
+zig[expend]-a[-ø]-am	NF.V.PT.ABS.COP-3-SG	yes	zig	expend		P102296:r.col4.2'.1	L-m-m-m+NF
+kiszib[seal//sealed_tablet]	N	yes	kiszib	seal	sealed_tablet	P100240:r.4.1	L//
+5(disz)[one]-ak-am[-'a]	NU.GEN.COP-3-SG.L1	yes	5(disz)	one		P111517:r.1.2	LN-m-m-m
+mu[-ni][-n]-kur[enter][-esz]	VEN.L1.3-SG-H-A.V.3-PL	yes	kur	enter		P101001:o.4.1	m-m-m-L-m
+ba-ug[die][-esz]	MID.V.PL.3-PL-S	no	ug	die		P100265:r.1.1	m-L-m
+mu-nnee[-a][-n]-du[build][-ø]	VEN.3-PL.DAT.3-SG-H-A.V.3-SG-P	yes	du	build		P101761:r.10.9	m-m-m-m-L-m
+ba-du[build][-ø]-ta	MID.V.3-SG-S.ABL	yes	du	build		P100764:o.4.4	m-L-m-m
+i-n-du[build][-ø]-a	FIN.3-SG-H-A.V.3-SG-P.SUB	yes	du	build		P226302:a.5.1	m-m-L-m-m
+nu-tuku[acquire][-a]	NEG.NF.V.PT	yes	tuku	acquire		P101904:r.2.4	m-L-m+NF
+du[go][-ed]-ani[-'a]	NF.V.PF.F.3-SG-H-POSS.L1	no	du	go		P100149:o.4.2	L-m-m-m+NF
+sa-sa[pay_for]-ed-e	NF.V.RDP.F.DAT-NH	yes	sa	pay_for		P100779:o.3.2	m-L-m-m+NF
+sug-sug[repay]-ed[-ø]-am	NF.V.RDP.F.ABS.COP-3-SG	yes	sug	repay		P100107:o.4.1	m-L-m-m-m+NF
+us[follow][-ø]-ak-ak-ta	NF.V.ABS.GEN.GEN.ABL	yes	us	follow		P101496:o.3.6	L-m-m-m-m+NF
+ba-usz[die][-ø][-a][-ak][-ra]	MID.V.3-SG-S.SUB.GEN.DAT-H	yes	usz	die		P138969:o.10.3	m-L-m-m-m-m
+i-ni[-b]-la[weigh]-e-a	FIN.L1.3-SG-NH-P.V.3-SG-A.SUB	yes	la	weigh		P100065:o.5.1	m-m-m-L-m-m
+mu[-b]-da-gen[go][-ø]-a-'a	VEN.3-NH.COM.V.3-SG-S.SUB.L1	yes	gen	go		P100099:r.2.1	m-m-m-L-m-m-m
+i[-n]-dab[seize//take_charge_of][-ø]	FIN.3-SG-H-A.V.3-SG-P	yes	dab	seize	take_charge_of	P100159:o.3.2	m-m-L//-m
+dirig[excess//intercalary][-'a]	N.L1	yes	dirig	excess	intercalary	P100835:o.4.2	L//-m
+Urgigir[1]	PN.GEN	no	Urgigir	1		P101275:o.2.1	L#
+i-nn-szi[-n]-sa[pay_for][-ø][-a]	FIN.3-SG-H.TERM.3-SG-H-A.V.3-SG-P.SUB	yes	sa	pay_for		P101851:o.6.1	m-m-m-m-L-m-m
+Ningirsu[1][-ak][-ak]	DN	no	Ningirsu	1		P101904:o.5.4	L#-m-m
+ba-zal[pass][-ø][-a][-'a]	MID.V.3-SG-S.SUB.L1	yes	zal	pass		P102354:r.7'.7	m-L-m-m-m
+du[go][-ed]	NF.V.PF.F	no	du	go		P100148:r.3.8	L-m+NF
+Nansze[1][-ak][-ak][-ak]-ta	DN.GEN.GEN.GEN.ABL	yes	Nansze	1		P101904:o.5.6	L#-m-m-m-m
+nu-dab[seize][-a]-sze[-ak][-ø]	NEG.NF.V.PT.TERM.GEN.ABS	yes	dab	seize		P132277:o.2.3	m-L-m-m-m-m+NF
+Ninmar[1][-ak][-ak]-sze	SN.GEN.TERM	no	Ninmar	1		P100300:o.4.2	L#-m-m-m
+nu-gi-gi[turn]-ed	NEG.NF.V.RDP.F	yes	gi	turn		P101851:o.7.1	m-m-L-m+NF
+gar-gar[place][-ed]	NF.V.RDP.PF.F	no	gar	place		P110716:r.4.2	m-L-m+NF
+Girsu[1]-ak[-ak][-ak]-ene[-ø]	SN.GEN.GEN.GEN.PL.ABS	yes	Girsu	1		P116260:o.3.2	L#-m-m-m-m-m
+usz[die//dead][-ø]	NF.V.ABS	yes	usz	die	dead	P130916:o.3.1	L//-m+NF
+Urszulpa'e[1][-ak]	PN	no	Urszulpa'e	1		P142827:o.col2.11.2	L#-m
+gid[lengthen]-a[-ø]	NF.V.PT.GEN.ABS	no	gid	lengthen		P202737:o.6.3	L-m-m+NF
+dirig[surplus//exceed]-a[-ø]-am	NF.V.PT.ABS.COP-3-SG	yes	dirig	surplus	exceed	P248871:r.8.1	L//-m-m-m+NF
+nu-zir-zir[break][-a][-ø]	NEG.NF.V.RDP.PT.ABS	yes	zir	break		P339512:r.5.2	m-m-L-m-m+NF

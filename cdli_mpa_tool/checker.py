@@ -11,6 +11,13 @@ from cdli_mpa_tool.annotation_layers import (
 VERB_STEM_AND_NON_FINITE_SUFFIX = ["RDP", "PF", "PL", "ABS", "PT", "F"]
 
 
+def counts_of_the_slots(segm, xpostag):
+    """(dashes of SEGM, dots of XPOSTAG), the two counts the slot check compares.
+    NF has no segment of its own. The shared cases are in tests/data/segm_cases.tsv."""
+    segm_without_guide_word = re.sub(r"(?<=[A-Za-z0-9_)'])\[(?!-)[^\]]*\]", "[]", segm)
+    return segm_without_guide_word.count('-'), len([tag for tag in xpostag.split('.') if tag != 'NF']) - 1
+
+
 class CONLChecker:
     def __init__(self, pathname, verbose):
         self.inputFileName = pathname
@@ -91,9 +98,7 @@ class CONLChecker:
     def __check_segm_xpostag(self, segm, xpostag, linenumber):
         if xpostag == '_' and segm in ('_', '_[_]'):
             return
-        segm_without_guide_word = re.sub(r"(?<=[A-Za-z0-9_)'])\[(?!-)[^\]]*\]", "[]", segm)
-        count_dash = segm_without_guide_word.count('-')
-        count_dot = len([tag for tag in xpostag.split('.') if tag != 'NF']) - 1
+        count_dash, count_dot = counts_of_the_slots(segm, xpostag)
         if count_dot != count_dash:
             self.report('Warning', 'The xpostag dot count {0} in line number {1} in file {2} does not match '
                                    'with segm dash count {3}.'
