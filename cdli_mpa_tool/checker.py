@@ -98,7 +98,7 @@ class CONLChecker:
                     r"^([123]-(SG|PL)(-(H|NH))?(-(A|P|S|L3|OB))?|DAT|COM|ABL|TERM|L1|L2|L3)$")
                 takes_nominal_suffixes = 'NF' in prefix_list or 'SUB' in suffix_list
                 for p in prefix_list:
-                    if p not in VERB_PREFIX and not verb_prefix_in_the_chain.match(p):
+                    if p not in VERB_PREFIX and p not in VERB_INFIX and not verb_prefix_in_the_chain.match(p):
                         click.echo(
                             u'\nError: The xpostag {0} in line number {1} in file {2} has a prefix {3} not in verb postag prefix list {4}.'
                                 .format(xpostag, linenumber,
